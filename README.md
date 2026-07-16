@@ -1,7 +1,7 @@
 # Object-detection
 Real-time Object Detection and Tracking using YOLOv8, Deep SORT, and OpenCV with support for webcam and video input.
 
-## 📌 Features
+##  Features
 
 -  Real-time object detection from webcam or video
 -  YOLOv8 pre-trained model for object detection
